@@ -1,0 +1,1854 @@
+% Le préambule
+\documentclass[12pt,a4paper]{report}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\geometry{margin=2.5cm}
+
+% Le corps du document
+\begin{document}
+
+% Page de garde
+\begin{center}
+    \includegraphics[width=10cm]{images/logo_enta.png} \\
+    \textbf{ } \\
+    \textbf{ } \\
+    {\Large \textbf{École Nationale des Technologies Avancées de Laâyoune}} \\
+    \textbf{ } \\
+    {\large Filière : Deux Années Préparatoires au Cycle Ingénieur} \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    {\Huge \textbf{Rapport des travaux pratiques}} \\
+    \textbf{ } \\
+    \textbf{ } \\
+    {\Large Module M115 : Algorithmique et Programmation Python} \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    {\large Réalisé par :} \\
+    \textbf{ } \\
+    {\Large \textbf{Hafssa Gaabou}} \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    \textbf{ } \\
+    {\large Année universitaire : 2026-2027}
+\end{center}
+
+\chapter*{Remerciements}
+
+Je remercie les professeurs de l'École Nationale des Technologies Avancées de Laâyoune, et surtout ceux du module M115, pour leurs explications pendant les séances de cours et de travaux pratiques.
+
+Je remercie aussi mes camarades de classe pour leur aide et leurs échanges, et ma famille pour son soutien.
+
+\begin{flushright}
+    \textbf{Hafssa Gaabou}
+\end{flushright}
+
+\chapter*{Résumé}
+
+Ce rapport contient les travaux pratiques du module M115 : Algorithmique et Programmation Python. Il y a 67 exercices dans cinq TP. On commence par les variables, ensuite les conditions, les boucles et les structures de données.
+
+Pour chaque exercice, je donne l'énoncé, une petite explication, le code et le résultat de l'exécution.
+
+\textbf{Mots-clés :} Python, variables, conditions, boucles, listes, tuples, ensembles, dictionnaires.
+
+% Table des matières
+\tableofcontents
+
+\chapter{Introduction générale}
+
+\section{Contexte}
+
+La programmation est importante pour un futur ingénieur, car elle permet de résoudre des problèmes et de traiter des données. Dans ce module, on utilise le langage Python, qui est simple à lire et à écrire.
+
+\section{Objectifs des travaux pratiques}
+
+Les objectifs de ces TP sont :
+
+\begin{itemize}
+    \item utiliser les variables et les types de données ;
+    \item lire des données et afficher des résultats ;
+    \item utiliser les conditions \texttt{if}, \texttt{elif} et \texttt{else} ;
+    \item utiliser les boucles \texttt{for} et \texttt{while} ;
+    \item utiliser les listes, les tuples, les ensembles, les dictionnaires et les chaînes.
+\end{itemize}
+
+\section{Outils utilisés}
+
+\begin{itemize}
+    \item Python pour les programmes ;
+    \item Visual Studio Code pour écrire le code ;
+    \item LaTeX pour écrire ce rapport.
+\end{itemize}
+
+\section{Organisation du rapport}
+
+Le tableau suivant montre le contenu de chaque chapitre.
+
+\begin{center}
+    \begin{tabular}{|c|l|c|}
+        \hline
+        \textbf{Chapitre} & \textbf{Contenu} & \textbf{Exercices} \\
+        \hline
+        2 & TP1 : Variables et entrées/sorties & 14 \\
+        \hline
+        3 & TP2 : Structures conditionnelles & 12 \\
+        \hline
+        4 & TP3 : Boucles, nombres et chaînes de caractères & 12 \\
+        \hline
+        5 & TP4 (partie 1) : Boucles imbriquées & 5 \\
+        \hline
+        6 & TP4 (partie 2) : Structures de données & 17 \\
+        \hline
+        7 & TP5 : Exercices de synthèse & 7 \\
+        \hline
+    \end{tabular}
+\end{center}
+
+Pour certains exercices, le programme est exécuté plusieurs fois avec des valeurs différentes.
+
+% TP1 : Variables et entrées/sorties
+\chapter{TP1 : Variables et entrées/sorties}
+
+Dans ce premier TP, on travaille avec les variables, la lecture avec input() et l'affichage avec print().
+
+\section{Exercice 1 : Affichage}
+
+\textbf{Énoncé :} Écrire un algorithme qui affiche le message suivant : « BIENVENUE À L'ENTA LAAYOUNE ».
+
+\textbf{Explication :} On utilise print() pour afficher le message.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9cm]{images/tp1_exo1_code.png} \\
+        Figure 2.1 : Code de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp1_exo1_resultat.png} \\
+        Figure 2.2 : Résultat de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\section{Exercice 2 : Variable}
+
+\textbf{Énoncé :} Créer une variable contenant votre âge, puis afficher sa valeur.
+
+\textbf{Explication :} On met l'âge dans la variable age, puis on l'affiche avec print().
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp1_exo2_code.png} \\
+        Figure 2.3 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp1_exo2_resultat.png} \\
+        Figure 2.4 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\section{Exercice 3 : Affectation}
+
+\textbf{Énoncé :} Créer une variable \texttt{a} contenant une valeur entière. Affecter ensuite la valeur de \texttt{a} à une variable \texttt{b}. Afficher la valeur de \texttt{b}.
+
+\textbf{Explication :} On donne la valeur de a à b. La variable a ne change pas.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp1_exo3_code.png} \\
+        Figure 2.5 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp1_exo3_resultat.png} \\
+        Figure 2.6 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\section{Exercice 4 : Lecture d'un entier}
+
+\textbf{Énoncé :} Écrire un algorithme qui demande à l'utilisateur de saisir un nombre entier, puis affiche le nombre saisi.
+
+\textbf{Explication :} On lit le nombre avec input() et on le convertit en entier avec int().
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9cm]{images/tp1_exo4_code.png} \\
+        Figure 2.7 : Code de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp1_exo4_resultat.png} \\
+        Figure 2.8 : Résultat de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\section{Exercice 5 : Lecture d'une chaîne de caractères}
+
+\textbf{Énoncé :} Demander à l'utilisateur de saisir sa ville de résidence, puis afficher un message indiquant la ville où il habite.
+
+\textbf{Explication :} La ville est un texte, donc on n'a pas besoin de conversion après input().
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=10cm]{images/tp1_exo5_code.png} \\
+        Figure 2.9 : Code de l'exercice 5
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6.5cm]{images/tp1_exo5_resultat.png} \\
+        Figure 2.10 : Résultat de l'exercice 5
+    \end{tabular}
+\end{center}
+
+\section{Exercice 6 : Informations personnelles}
+
+\textbf{Énoncé :} Demander à l'utilisateur de saisir :
+\begin{itemize}
+  \item son prénom ;
+  \item son nom ;
+  \item son âge.
+\end{itemize}
+Afficher ensuite une phrase récapitulative.
+
+\textbf{Explication :} On lit les trois informations, puis on les affiche dans une seule phrase.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11cm]{images/tp1_exo6_code.png} \\
+        Figure 2.11 : Code de l'exercice 6
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp1_exo6_resultat.png} \\
+        Figure 2.12 : Résultat de l'exercice 6
+    \end{tabular}
+\end{center}
+
+\section{Exercice 7 : Permutation de deux variables}
+
+\textbf{Énoncé :} Lire deux variables \texttt{a} et \texttt{b} au clavier. Permuter leurs valeurs. Afficher ensuite les nouvelles valeurs de \texttt{a} et de \texttt{b}.
+
+\textbf{Explication :} On utilise une troisième variable n pour garder l'ancienne valeur de a. Sinon on perd cette valeur.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=10.5cm]{images/tp1_exo7_code.png} \\
+        Figure 2.13 : Code de l'exercice 7
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp1_exo7_resultat.png} \\
+        Figure 2.14 : Résultat de l'exercice 7
+    \end{tabular}
+\end{center}
+
+\section{Exercice 8 : Opérations arithmétiques}
+
+\textbf{Énoncé :} Lire deux nombres entiers \texttt{x} et \texttt{y}. Calculer et afficher :
+\begin{itemize}
+  \item la somme de \texttt{x} et \texttt{y} ;
+  \item la différence de \texttt{x} et \texttt{y} ;
+  \item le produit de \texttt{x} et \texttt{y} ;
+  \item le quotient de \texttt{x} par \texttt{y}.
+\end{itemize}
+
+\textbf{Explication :} On calcule chaque opération dans une variable, puis on affiche le résultat. Le nombre y doit être différent de 0.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11cm]{images/tp1_exo8_code.png} \\
+        Figure 2.15 : Code de l'exercice 8
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp1_exo8_resultat.png} \\
+        Figure 2.16 : Résultat de l'exercice 8
+    \end{tabular}
+\end{center}
+
+\section{Exercice 9 : Conversion de distance}
+
+\textbf{Énoncé :} Demander à l'utilisateur de saisir une distance exprimée en kilomètres. Convertir cette distance en mètres et afficher le résultat.
+
+\textbf{Explication :} On multiplie la distance par 1000, car 1 km = 1000 m.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11.5cm]{images/tp1_exo9_code.png} \\
+        Figure 2.17 : Code de l'exercice 9
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6.5cm]{images/tp1_exo9_resultat.png} \\
+        Figure 2.18 : Résultat de l'exercice 9
+    \end{tabular}
+\end{center}
+
+\section{Exercice 10 : Conversion de température}
+
+\textbf{Énoncé :} Demander à l'utilisateur de saisir une température exprimée en degrés Celsius. Convertir cette température en degrés Fahrenheit et afficher la valeur obtenue, en utilisant la formule :
+\begin{center}
+F = 9/5 * C + 32
+\end{center}
+
+\textbf{Explication :} On applique la formule donnée dans l'énoncé.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12cm]{images/tp1_exo10_code.png} \\
+        Figure 2.19 : Code de l'exercice 10
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7.5cm]{images/tp1_exo10_resultat.png} \\
+        Figure 2.20 : Résultat de l'exercice 10
+    \end{tabular}
+\end{center}
+
+\section{Exercice 11 : Rectangle}
+
+\textbf{Énoncé :} Demander à l'utilisateur de saisir la longueur L et la largeur l d'un rectangle. Calculer puis afficher son aire et son périmètre.
+
+\textbf{Explication :} Aire = longueur * largeur et périmètre = 2 * (longueur + largeur).
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12.5cm]{images/tp1_exo11_code.png} \\
+        Figure 2.21 : Code de l'exercice 11
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp1_exo11_resultat.png} \\
+        Figure 2.22 : Résultat de l'exercice 11
+    \end{tabular}
+\end{center}
+
+\section{Exercice 12 : Calcul d'une moyenne}
+
+\textbf{Énoncé :} Demander à l'utilisateur de saisir quatre nombres. Calculer puis afficher leur moyenne. Le résultat doit pouvoir être un nombre décimal.
+
+\textbf{Explication :} On fait la somme des quatre nombres entre parenthèses, puis on divise par 4.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11cm]{images/tp1_exo12_code.png} \\
+        Figure 2.23 : Code de l'exercice 12
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp1_exo12_resultat.png} \\
+        Figure 2.24 : Résultat de l'exercice 12
+    \end{tabular}
+\end{center}
+
+\section{Exercice 13 : Calcul du prix à payer}
+
+\textbf{Énoncé :} Un client achète plusieurs unités d'un produit. Demander à l'utilisateur la quantité achetée et le prix unitaire, puis calculer le prix total. Le magasin accorde ensuite une réduction de 15 \%. Calculer et afficher :
+\begin{itemize}
+  \item le prix total avant réduction ;
+  \item le montant de la réduction ;
+  \item le prix final à payer.
+\end{itemize}
+
+\textbf{Explication :} On calcule le total, ensuite la réduction (total * 15 / 100), puis on soustrait la réduction du total.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12.5cm]{images/tp1_exo13_code.png} \\
+        Figure 2.25 : Code de l'exercice 13
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6.5cm]{images/tp1_exo13_resultat.png} \\
+        Figure 2.26 : Résultat de l'exercice 13
+    \end{tabular}
+\end{center}
+
+\section{Exercice 14 : Conversion de monnaie}
+
+\textbf{Énoncé :} Demander à l'utilisateur un montant en dirhams marocains (MAD) et le taux de conversion MAD vers EUR. Convertir le montant en euros et afficher le résultat.
+
+\textbf{Explication :} On multiplie le montant en dirhams par le taux saisi. Le taux du test est seulement un exemple.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12.5cm]{images/tp1_exo14_code.png} \\
+        Figure 2.27 : Code de l'exercice 14
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8.5cm]{images/tp1_exo14_resultat.png} \\
+        Figure 2.28 : Résultat de l'exercice 14
+    \end{tabular}
+\end{center}
+
+% TP2 : Structures conditionnelles
+\chapter{TP2 : Structures conditionnelles}
+
+Dans ce TP, on utilise les conditions if, elif et else.
+
+\section{Exercice 1 : Carré ou rectangle}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire la longueur et la largeur d'un rectangle, puis de déterminer s'il s'agit d'un carré ou d'un rectangle non carré.
+
+\textbf{Explication :} Si la longueur est égale à la largeur, c'est un carré. Sinon c'est un rectangle non carré.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8.5cm]{images/tp2_exo1_code.png} \\
+        Figure 3.1 : Code de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp2_exo1_resultat.png} \\
+        Figure 3.2 : Résultat de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\section{Exercice 2 : Pair ou impair}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire un entier et d'afficher « Pair » s'il est pair, sinon « Impair ».
+
+\textbf{Explication :} Un nombre est pair si le reste de sa division par 2 est égal à 0.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp2_exo2_code.png} \\
+        Figure 3.3 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp2_exo2_resultat.png} \\
+        Figure 3.4 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\section{Exercice 3 : Valeur absolue}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire un nombre entier X et d'afficher sa valeur absolue sans utiliser la fonction \texttt{abs()}.
+
+\textbf{Explication :} Si X est négatif, on prend -X. Sinon on garde X.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7.5cm]{images/tp2_exo3_code.png} \\
+        Figure 3.5 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp2_exo3_resultat.png} \\
+        Figure 3.6 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\section{Exercice 4 : Majorité}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire l'âge d'une personne et d'afficher « Personne majeure » si son âge est supérieur ou égal à 18 ans.
+
+\textbf{Explication :} On compare l'âge avec 18. J'ai aussi ajouté un message pour le cas où la personne est mineure.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7.5cm]{images/tp2_exo4_code.png} \\
+        Figure 3.7 : Code de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp2_exo4_resultat.png} \\
+        Figure 3.8 : Résultat de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\section{Exercice 5 : Validité d'une note}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire une note numérique et de vérifier si elle appartient à l'intervalle [0, 20], puis d'afficher un message approprié.
+
+\textbf{Explication :} La note doit être supérieure ou égale à 0 et inférieure ou égale à 20, donc on utilise and.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9.5cm]{images/tp2_exo5_code.png} \\
+        Figure 3.9 : Code de l'exercice 5
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp2_exo5_resultat.png} \\
+        Figure 3.10 : Résultat de l'exercice 5
+    \end{tabular}
+\end{center}
+
+\section{Exercice 6 : Divisibilité}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire deux entiers strictement positifs A et B, puis de déterminer si A est divisible par B.
+
+\textbf{Explication :} On vérifie d'abord que A et B sont positifs. Ensuite on regarde si le reste de A par B est égal à 0.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11cm]{images/tp2_exo6_code.png} \\
+        Figure 3.11 : Code de l'exercice 6
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp2_exo6_resultat.png} \\
+        Figure 3.12 : Résultat de l'exercice 6
+    \end{tabular}
+\end{center}
+
+\section{Exercice 7 : Personne la plus âgée}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire les noms et les âges de trois personnes, puis d'afficher le nom de la personne la plus âgée.
+
+\textbf{Explication :} On compare l'âge de chaque personne avec l'âge des deux autres.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9cm]{images/tp2_exo7_code.png} \\
+        Figure 3.13 : Code de l'exercice 7
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6.5cm]{images/tp2_exo7_resultat.png} \\
+        Figure 3.14 : Résultat de l'exercice 7
+    \end{tabular}
+\end{center}
+
+\section{Exercice 8 : Plus grand de quatre entiers}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire quatre entiers et d'afficher le plus grand. Utiliser uniquement deux variables pour stocker les valeurs lues et effectuer la comparaison.
+
+\textbf{Explication :} La variable grand garde le plus grand nombre. Chaque nouveau nombre est lu dans n et comparé avec grand.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp2_exo8_code.png} \\
+        Figure 3.15 : Code de l'exercice 8
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp2_exo8_resultat.png} \\
+        Figure 3.16 : Résultat de l'exercice 8
+    \end{tabular}
+\end{center}
+
+\section{Exercice 9 : Nature d'un caractère}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire un caractère et de déterminer s'il s'agit d'une lettre majuscule, d'une lettre minuscule ou d'un autre caractère. Dans ce dernier cas, afficher « Autre caractère ».
+
+\textbf{Explication :} On regarde si le caractère est entre A et Z, ou entre a et z. Sinon c'est un autre caractère.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp2_exo9_code.png} \\
+        Figure 3.17 : Code de l'exercice 9
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp2_exo9_resultat.png} \\
+        Figure 3.18 : Résultat de l'exercice 9
+    \end{tabular}
+\end{center}
+
+\section{Exercice 10 : Voyelle ou consonne}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire une lettre de l'alphabet et d'indiquer s'il s'agit d'une voyelle ou d'une consonne. On supposera que l'utilisateur saisit une seule lettre.
+
+\textbf{Explication :} On met la lettre en minuscule, puis on cherche si elle est dans la liste des voyelles.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp2_exo10_code.png} \\
+        Figure 3.19 : Code de l'exercice 10
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp2_exo10_resultat.png} \\
+        Figure 3.20 : Résultat de l'exercice 10
+    \end{tabular}
+\end{center}
+
+\section{Exercice 11 : Jour de la semaine}
+
+\textbf{Énoncé :} Créer un programme Python permettant de lire un entier compris entre 0 et 6 et d'afficher le jour correspondant, en considérant que 0 représente dimanche. Afficher un message d'erreur si la valeur est en dehors de cet intervalle.
+
+\textbf{Explication :} On teste chaque valeur de 0 à 6 avec elif. Le else affiche le message d'erreur.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9.5cm]{images/tp2_exo11_code.png} \\
+        Figure 3.21 : Code de l'exercice 11
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp2_exo11_resultat.png} \\
+        Figure 3.22 : Résultat de l'exercice 11
+    \end{tabular}
+\end{center}
+
+\section{Exercice 12 : Équation du second degré}
+
+\textbf{Énoncé :} Créer un programme Python permettant de résoudre dans R l'équation ax² + bx + c = 0. Traiter les cas où a = 0, où le discriminant est positif, nul ou négatif.
+
+\textbf{Explication :} Si a = 0, l'équation est du premier degré. Sinon on calcule delta = b*b - 4*a*c et on regarde son signe : s'il est positif il y a deux solutions, s'il est nul il y a une seule solution, et s'il est négatif il n'y a pas de solution réelle.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=10cm]{images/tp2_exo12_code.png} \\
+        Figure 3.23 : Code de l'exercice 12
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6.5cm]{images/tp2_exo12_resultat.png} \\
+        Figure 3.24 : Résultat de l'exercice 12
+    \end{tabular}
+\end{center}
+
+% TP3 : Boucles, nombres et chaînes de caractères
+\chapter{TP3 : Boucles, nombres et chaînes de caractères}
+
+Dans ce TP, on utilise les boucles for et while avec des nombres et des chaînes de caractères.
+
+\section{Exercice 1 : Somme d'une série}
+
+\textbf{Énoncé :} Lire un entier naturel N, puis calculer et afficher la somme des N premiers termes de la série :
+\begin{center}
+S = 1 + 1/2 + 1/3 + ... + 1/N
+\end{center}
+Vérifier que N est strictement positif.
+
+\textbf{Explication :} On commence avec S = 0 et on ajoute 1/i à chaque tour. On écrit N + 1 dans range() pour arriver jusqu'à N.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11.5cm]{images/tp3_exo1_code.png} \\
+        Figure 4.1 : Code de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp3_exo1_resultat.png} \\
+        Figure 4.2 : Résultat de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\section{Exercice 2 : Puissance par multiplications successives}
+
+\textbf{Énoncé :} Lire deux entiers naturels X et N, puis calculer X puissance N en utilisant uniquement des multiplications successives. Ne pas utiliser l'opérateur \texttt{**}.
+
+\textbf{Explication :} On commence avec P = 1, puis on multiplie par X, N fois.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp3_exo2_code.png} \\
+        Figure 4.3 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp3_exo2_resultat.png} \\
+        Figure 4.4 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\section{Exercice 3 : Nombre de chiffres}
+
+\textbf{Énoncé :} Lire un entier et afficher le nombre de chiffres qui le composent. Le programme doit également fonctionner pour 0.
+
+\textbf{Explication :} On divise le nombre par 10 jusqu'à arriver à 0, et on compte le nombre de divisions. Le cas 0 est traité à part.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7.5cm]{images/tp3_exo3_code.png} \\
+        Figure 4.5 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp3_exo3_resultat.png} \\
+        Figure 4.6 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\section{Exercice 4 : Nombre parfait}
+
+\textbf{Énoncé :} Lire un entier positif et déterminer s'il est parfait. Un nombre est parfait lorsqu'il est égal à la somme de ses diviseurs positifs strictement inférieurs à lui. Exemple : 28 = 1 + 2 + 4 + 7 + 14.
+
+\textbf{Explication :} On cherche les diviseurs de N avec une boucle et on fait leur somme. Si la somme est égale à N, le nombre est parfait.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=10cm]{images/tp3_exo4_code.png} \\
+        Figure 4.7 : Code de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp3_exo4_resultat.png} \\
+        Figure 4.8 : Résultat de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\section{Exercice 5 : Table de multiplication}
+
+\textbf{Énoncé :} Lire un entier N et afficher sa table de multiplication de 1 à 10, sous la forme : N x i = résultat.
+
+\textbf{Explication :} La boucle va de 1 à 10 et affiche une ligne à chaque tour.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9cm]{images/tp3_exo5_code.png} \\
+        Figure 4.9 : Code de l'exercice 5
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp3_exo5_resultat.png} \\
+        Figure 4.10 : Résultat de l'exercice 5
+    \end{tabular}
+\end{center}
+
+\section{Exercice 6 : Inverser une chaîne}
+
+\textbf{Énoncé :} Lire une chaîne de caractères, puis afficher cette chaîne dans l'ordre inverse en utilisant une boucle.
+
+\textbf{Explication :} On parcourt la chaîne du dernier caractère jusqu'au premier. On met end="" pour rester sur la même ligne.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=10.5cm]{images/tp3_exo6_code.png} \\
+        Figure 4.11 : Code de l'exercice 6
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp3_exo6_resultat.png} \\
+        Figure 4.12 : Résultat de l'exercice 6
+    \end{tabular}
+\end{center}
+
+\section{Exercice 7 : Conversion en majuscules}
+
+\textbf{Énoncé :} Lire une chaîne et construire une nouvelle chaîne dans laquelle toutes les lettres sont en majuscules. Utiliser une boucle et la méthode \texttt{upper()} caractère par caractère.
+
+\textbf{Explication :} On prend chaque caractère, on le met en majuscule et on l'ajoute à la nouvelle chaîne ch2.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9cm]{images/tp3_exo7_code.png} \\
+        Figure 4.13 : Code de l'exercice 7
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6.5cm]{images/tp3_exo7_resultat.png} \\
+        Figure 4.14 : Résultat de l'exercice 7
+    \end{tabular}
+\end{center}
+
+\section{Exercice 8 : Fréquence d'un caractère}
+
+\textbf{Énoncé :} Lire une chaîne et un caractère, puis compter et afficher le nombre d'occurrences de ce caractère dans la chaîne.
+
+\textbf{Explication :} On parcourt la chaîne et on ajoute 1 au compteur quand on trouve le caractère.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=10.5cm]{images/tp3_exo8_code.png} \\
+        Figure 4.15 : Code de l'exercice 8
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp3_exo8_resultat.png} \\
+        Figure 4.16 : Résultat de l'exercice 8
+    \end{tabular}
+\end{center}
+
+\section{Exercice 9 : Palindrome}
+
+\textbf{Énoncé :} Lire une chaîne et déterminer si elle se lit de la même façon de gauche à droite et de droite à gauche. Ignorer les espaces et les différences entre majuscules et minuscules. Exemple : « Radar » est un palindrome.
+
+\textbf{Explication :} On enlève les espaces et on met tout en minuscules. Ensuite on construit la chaîne inverse et on compare.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=10.5cm]{images/tp3_exo9_code.png} \\
+        Figure 4.17 : Code de l'exercice 9
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp3_exo9_resultat.png} \\
+        Figure 4.18 : Résultat de l'exercice 9
+    \end{tabular}
+\end{center}
+
+\section{Exercice 10 : Somme des factorielles des chiffres}
+
+\textbf{Énoncé :} Lire un entier positif et vérifier s'il est égal à la somme des factorielles de ses chiffres. Exemple : 1! + 4! + 5! = 1 + 24 + 120 = 145. Calculer les factorielles à l'aide d'une boucle.
+
+\textbf{Explication :} On prend les chiffres un par un avec \% 10 et // 10. Pour chaque chiffre on calcule sa factorielle et on l'ajoute à la somme.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11cm]{images/tp3_exo10_code.png} \\
+        Figure 4.19 : Code de l'exercice 10
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11.5cm]{images/tp3_exo10_resultat.png} \\
+        Figure 4.20 : Résultat de l'exercice 10
+    \end{tabular}
+\end{center}
+
+\section{Exercice 11 : Triangle d'astérisques}
+
+\textbf{Énoncé :} Lire un entier positif H et afficher un triangle de H lignes. Exemple pour H = 5 :
+\begin{flushleft}
+\texttt{*} \\
+\texttt{**} \\
+\texttt{***} \\
+\texttt{****} \\
+\texttt{*****}
+\end{flushleft}
+
+\textbf{Explication :} La première boucle est pour les lignes et la deuxième pour les étoiles de chaque ligne.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9.5cm]{images/tp3_exo11_code.png} \\
+        Figure 4.21 : Code de l'exercice 11
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp3_exo11_resultat.png} \\
+        Figure 4.22 : Résultat de l'exercice 11
+    \end{tabular}
+\end{center}
+
+\section{Exercice 12 : Nombres premiers}
+
+\textbf{Énoncé :} Lire un entier N et afficher tous les nombres premiers compris entre 2 et N. Utiliser des boucles imbriquées pour tester les diviseurs de chaque nombre.
+
+\textbf{Explication :} Pour chaque nombre i, on cherche un diviseur entre 2 et i - 1. Si on en trouve un, le nombre n'est pas premier.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9.5cm]{images/tp3_exo12_code.png} \\
+        Figure 4.23 : Code de l'exercice 12
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp3_exo12_resultat.png} \\
+        Figure 4.24 : Résultat de l'exercice 12
+    \end{tabular}
+\end{center}
+
+% TP4 (partie 1) : Boucles imbriquées
+\chapter{TP4 (partie 1) : Boucles imbriquées}
+
+Dans cette partie, on utilise une boucle à l'intérieur d'une autre boucle.
+
+\section{Exercice 1 : Nombres parfaits}
+
+\textbf{Énoncé :} Un nombre parfait est un entier égal à la somme de ses diviseurs stricts. Exemple : 6 = 1 + 2 + 3 est un nombre parfait.
+\begin{enumerate}
+  \item Écrire un programme Python qui demande un nombre entier positif à l'utilisateur et détermine s'il s'agit d'un nombre parfait.
+  \item Écrire un programme qui recherche et affiche tous les nombres parfaits compris entre 1 et N.
+\end{enumerate}
+
+\textbf{Explication :} Pour la question 1, on fait la somme des diviseurs de n et on la compare avec n. Pour la question 2, on répète le même travail pour tous les nombres de 1 à N.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11cm]{images/tp4_1_exo1_code.png} \\
+        Figure 5.1 : Code de l'exercice 1 (question 1)
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp4_1_exo1_resultat.png} \\
+        Figure 5.2 : Résultat de l'exercice 1 (question 1)
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp4_1_exo1_question2_code.png} \\
+        Figure 5.3 : Code de l'exercice 1 (question 2)
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp4_1_exo1_question2_resultat.png} \\
+        Figure 5.4 : Résultat de l'exercice 1 (question 2)
+    \end{tabular}
+\end{center}
+
+\section{Exercice 2 : Table de multiplication}
+
+\textbf{Énoncé :} Écrire un programme qui affiche la table de multiplication de 1 à 5 sous forme de grille. Chaque ligne i et colonne j doit afficher le produit i x j.
+
+\textbf{Explication :} La boucle i est pour les lignes et la boucle j pour les colonnes. Le :4 sert à aligner les nombres.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9cm]{images/tp4_1_exo2_code.png} \\
+        Figure 5.5 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp4_1_exo2_resultat.png} \\
+        Figure 5.6 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\section{Exercice 3 : Compression de caractères (Run-Length Encoding)}
+
+\textbf{Énoncé :} Écrire un programme qui compresse une chaîne de caractères en remplaçant les suites de caractères identiques par le caractère suivi de son nombre d'apparitions.
+\begin{itemize}
+  \item Chaîne d'entrée : « aaabbcdddde »
+  \item Résultat affiché : « a3b2c1d4e1 »
+\end{itemize}
+Indice : utiliser une boucle pour parcourir les caractères et un compteur pour suivre combien de fois d'affilée le même caractère se répète avant de changer.
+
+\textbf{Explication :} On compare chaque caractère avec le caractère précédent. S'ils sont égaux, on augmente le compteur. Sinon, on ajoute le caractère et son nombre au résultat, et on recommence à 1.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11cm]{images/tp4_1_exo3_code.png} \\
+        Figure 5.7 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp4_1_exo3_resultat.png} \\
+        Figure 5.8 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\section{Exercice 4 : Recherche de sous-chaîne (Pattern Matching)}
+
+\textbf{Énoncé :} Parcourir une chaîne principale et une sous-chaîne caractère par caractère à l'aide d'indices imbriqués, sans utiliser l'opérateur \texttt{in} de Python.
+
+Écrire un programme qui vérifie si un petit mot (le motif, ex. : « thon ») est présent à l'intérieur d'une chaîne plus grande (ex. : « PYTHONIQUE »). Le programme doit afficher si le motif est trouvé et à quel endroit.
+
+\textbf{Explication :} Pour chaque position i du texte, on compare les lettres du motif une par une. Si toutes les lettres sont égales, le motif est trouvé.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=15cm]{images/tp4_1_exo4_code.png} \\
+        Figure 5.9 : Code de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp4_1_exo4_resultat.png} \\
+        Figure 5.10 : Résultat de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\section{Exercice 5 : Nombres d'Armstrong}
+
+\textbf{Énoncé :} Les nombres d'Armstrong (aussi appelés nombres narcissiques) sont égaux à la somme de leurs chiffres élevés à la puissance du nombre total de chiffres. Par exemple, 153 est un nombre d'Armstrong à 3 chiffres car :
+\begin{center}
+1³ + 5³ + 3³ = 1 + 125 + 27 = 153
+\end{center}
+\begin{enumerate}
+  \item Écrire un programme Python qui demande un nombre entier positif à l'utilisateur et détermine s'il s'agit d'un nombre d'Armstrong.
+  \item Écrire un programme qui recherche et affiche tous les nombres d'Armstrong compris entre 1 et N.
+\end{enumerate}
+
+\textbf{Explication :} On compte les chiffres avec len(), puis on fait la somme de chaque chiffre à la puissance k. Pour la question 2, on fait la même chose pour tous les nombres de 1 à N.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11cm]{images/tp4_1_exo5_code.png} \\
+        Figure 5.11 : Code de l'exercice 5 (question 1)
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp4_1_exo5_resultat.png} \\
+        Figure 5.12 : Résultat de l'exercice 5 (question 1)
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8.5cm]{images/tp4_1_exo5_question2_code.png} \\
+        Figure 5.13 : Code de l'exercice 5 (question 2)
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6.5cm]{images/tp4_1_exo5_question2_resultat.png} \\
+        Figure 5.14 : Résultat de l'exercice 5 (question 2)
+    \end{tabular}
+\end{center}
+
+% TP4 (partie 2) : Structures de données
+\chapter{TP4 (partie 2) : Structures de données}
+
+Dans cette partie, on travaille avec les listes, les tuples, les ensembles, les dictionnaires et les chaînes de caractères.
+
+\section{Les listes}
+
+\subsection{Exercice 1 : Gestion des températures}
+
+\textbf{Énoncé :} Un dispositif biomédical enregistre la température corporelle d'un patient pendant six heures. Les températures enregistrées sont :
+\begin{flushleft}
+\texttt{temperatures = [36.8, 37.1, 37.5, 38.2, 37.9, 37.4]}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher la liste des températures.
+  \item Afficher la première et la dernière température.
+  \item Afficher la température enregistrée à la troisième heure.
+  \item Ajouter une nouvelle température : 37.2.
+  \item Modifier la deuxième température par 37.0.
+  \item Supprimer la température 38.2.
+  \item Afficher le nombre de températures enregistrées.
+  \item Calculer la température moyenne.
+  \item Afficher la température maximale et minimale.
+  \item Afficher les températures supérieures à 37.5 °C.
+\end{enumerate}
+
+\textbf{Explication :} Les indices commencent à 0, donc la troisième heure est à l'indice 2. On utilise append() pour ajouter et remove() pour supprimer.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12.5cm]{images/tp4_2_listes_exo1_code.png} \\
+        Figure 6.1 : Code de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11.5cm]{images/tp4_2_listes_exo1_resultat.png} \\
+        Figure 6.2 : Résultat de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 2 : Gestion des mesures cardiaques}
+
+\textbf{Énoncé :} Un appareil de surveillance enregistre les fréquences cardiaques suivantes (en battements par minute) :
+\begin{flushleft}
+\texttt{frequences = [72, 75, 80, 78, 85, 90, 76, 82]}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher toutes les fréquences.
+  \item Ajouter une nouvelle mesure.
+  \item Trier les fréquences par ordre croissant.
+  \item Trier les fréquences par ordre décroissant.
+  \item Compter le nombre de mesures égales à 80.
+  \item Rechercher si la fréquence 90 existe dans la liste.
+  \item Créer une nouvelle liste contenant uniquement les fréquences supérieures à 80.
+  \item Calculer la moyenne des fréquences.
+\end{enumerate}
+
+\textbf{Explication :} On trie avec sorted() et on compte avec count(). La nouvelle liste contient seulement les valeurs supérieures à 80.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=13.5cm]{images/tp4_2_listes_exo2_code.png} \\
+        Figure 6.3 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=10cm]{images/tp4_2_listes_exo2_resultat.png} \\
+        Figure 6.4 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 3 : Gestion des équipements biomédicaux}
+
+\textbf{Énoncé :} Un laboratoire possède les équipements suivants :
+\begin{flushleft}
+\texttt{equip = ["ECG", "IRM", "Scanner", "Échographe",} \\
+\texttt{"Moniteur multiparamétrique"]}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher tous les équipements.
+  \item Ajouter un équipement : « Défibrillateur ».
+  \item Supprimer « Scanner ».
+  \item Vérifier si « ECG » existe dans la liste.
+  \item Afficher les équipements dont le nom contient plus de 8 caractères.
+  \item Afficher le nombre total d'équipements.
+  \item Copier la liste dans une nouvelle variable.
+  \item Afficher les deux listes.
+\end{enumerate}
+
+\textbf{Explication :} On utilise copy() pour avoir une deuxième liste indépendante de la première.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=15cm]{images/tp4_2_listes_exo3_code.png} \\
+        Figure 6.5 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=15cm]{images/tp4_2_listes_exo3_resultat.png} \\
+        Figure 6.6 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 4 : Analyse de plusieurs mesures}
+
+\textbf{Énoncé :} On dispose de deux listes contenant les mesures de deux patients :
+\begin{flushleft}
+\texttt{patient\_A = [36.8, 37.2, 37.0, 36.9]} \\
+\texttt{patient\_B = [37.1, 38.0, 37.5, 37.3]}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Fusionner les deux listes.
+  \item Calculer la moyenne des mesures des deux patients.
+  \item Trouver la valeur maximale.
+  \item Trouver la valeur minimale.
+  \item Afficher les mesures supérieures à 37.5.
+  \item Créer une nouvelle liste contenant les mesures des deux patients triées par ordre croissant.
+\end{enumerate}
+
+\textbf{Explication :} On fusionne les deux listes avec +, puis on utilise sum(), len(), max(), min() et sorted().
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12cm]{images/tp4_2_listes_exo4_code.png} \\
+        Figure 6.7 : Code de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11.5cm]{images/tp4_2_listes_exo4_resultat.png} \\
+        Figure 6.8 : Résultat de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\section{Les tuples}
+
+\subsection{Exercice 1 : Informations d'un patient}
+
+\textbf{Énoncé :} Un système biomédical stocke les informations de base d'un patient dans un tuple :
+\begin{flushleft}
+\texttt{patient = ("P001", "Ahmed", 25, 1.75, 70.5)}
+\end{flushleft}
+Les informations représentent respectivement : identifiant, nom, âge, taille et poids.
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher le tuple complet.
+  \item Afficher l'identifiant du patient.
+  \item Afficher le nom du patient.
+  \item Afficher son âge.
+  \item Afficher sa taille et son poids.
+  \item Afficher le nombre d'éléments du tuple.
+  \item Vérifier si le nom « Ahmed » existe dans le tuple.
+  \item Essayer de modifier l'âge du patient. Que constatez-vous ?
+\end{enumerate}
+
+\textbf{Explication :} On lit chaque élément avec son indice. Quand on essaye de modifier l'âge, Python donne une erreur TypeError : on constate qu'un tuple ne peut pas être modifié.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=14.5cm]{images/tp4_2_tuples_exo1_code.png} \\
+        Figure 6.9 : Code de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=10.5cm]{images/tp4_2_tuples_exo1_resultat.png} \\
+        Figure 6.10 : Résultat de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 2 : Décomposition des données}
+
+\textbf{Énoncé :} Un appareil ECG retourne les informations suivantes :
+\begin{flushleft}
+\texttt{resultat = ("ECG001", "Patient A", 78, "Normal")}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Décomposer le tuple dans quatre variables.
+  \item Afficher chaque variable séparément.
+  \item Échanger les valeurs de deux variables en utilisant une affectation multiple.
+  \item Créer un nouveau tuple contenant l'identifiant, la fréquence et le résultat.
+  \item Concaténer ce nouveau tuple avec un autre tuple contenant la date de mesure.
+\end{enumerate}
+
+\textbf{Explication :} On met les quatre éléments dans quatre variables. L'échange se fait en une seule ligne, sans variable intermédiaire.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12.5cm]{images/tp4_2_tuples_exo2_code.png} \\
+        Figure 6.11 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9cm]{images/tp4_2_tuples_exo2_resultat.png} \\
+        Figure 6.12 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 3 : Comparaison des mesures}
+
+\textbf{Énoncé :} Deux appareils mesurent la fréquence cardiaque d'un patient :
+\begin{flushleft}
+\texttt{appareil\_1 = (72, 75, 78, 80)} \\
+\texttt{appareil\_2 = (74, 76, 79, 82)}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Comparer les deux tuples.
+  \item Créer un troisième tuple contenant toutes les mesures.
+  \item Afficher les mesures de l'appareil 1 et de l'appareil 2 séparément.
+  \item Calculer la moyenne des mesures de chaque appareil.
+  \item Déterminer quel appareil possède la moyenne la plus élevée.
+\end{enumerate}
+
+\textbf{Explication :} On compare les tuples avec ==, puis on calcule la moyenne de chaque appareil et on compare les deux moyennes.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=14cm]{images/tp4_2_tuples_exo3_code.png} \\
+        Figure 6.13 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9.5cm]{images/tp4_2_tuples_exo3_resultat.png} \\
+        Figure 6.14 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\section{Les ensembles}
+
+Un ensemble n'a pas d'ordre, donc l'affichage peut changer d'une exécution à l'autre.
+
+\subsection{Exercice 1 : Patients suivis par deux services}
+
+\textbf{Énoncé :} Deux services hospitaliers suivent des patients :
+\begin{flushleft}
+\texttt{service\_A = \{"P001", "P002", "P003", "P004", "P005"\}} \\
+\texttt{service\_B = \{"P003", "P004", "P006", "P007"\}}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher les patients du service A.
+  \item Afficher les patients du service B.
+  \item Identifier les patients suivis par les deux services.
+  \item Identifier les patients suivis uniquement par le service A.
+  \item Identifier les patients suivis uniquement par le service B.
+  \item Identifier tous les patients suivis par au moins un des deux services.
+  \item Calculer le nombre total de patients distincts.
+\end{enumerate}
+Indication : utiliser les opérations \texttt{intersection()}, \texttt{difference()} et \texttt{union()}.
+
+\textbf{Explication :} On utilise intersection() pour les patients communs, difference() pour les patients d'un seul service et union() pour tous les patients.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12.5cm]{images/tp4_2_ensembles_exo1_code.png} \\
+        Figure 6.15 : Code de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=13cm]{images/tp4_2_ensembles_exo1_resultat.png} \\
+        Figure 6.16 : Résultat de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 2 : Détection des identifiants en double}
+
+\textbf{Énoncé :} Un système enregistre les identifiants des équipements utilisés dans un laboratoire :
+\begin{flushleft}
+\texttt{ID = ["EQ001", "EQ002", "EQ003", "EQ002",} \\
+\texttt{"EQ004", "EQ001", "EQ005", "EQ003"]}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Convertir la liste en ensemble.
+  \item Afficher les identifiants uniques.
+  \item Déterminer le nombre d'identifiants uniques.
+  \item Comparer le nombre d'éléments de la liste avec celui de l'ensemble.
+  \item Identifier les identifiants apparaissant plusieurs fois.
+\end{enumerate}
+Indication : vous pouvez utiliser une boucle et la méthode \texttt{count()} de la liste.
+
+\textbf{Explication :} La conversion avec set() enlève les doublons. Ensuite on utilise count() pour trouver les identifiants répétés.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=13.5cm]{images/tp4_2_ensembles_exo2_code.png} \\
+        Figure 6.17 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12.5cm]{images/tp4_2_ensembles_exo2_resultat.png} \\
+        Figure 6.18 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 3 : Comparaison des compétences techniques}
+
+\textbf{Énoncé :} Deux groupes d'étudiants maîtrisent certaines technologies :
+\begin{flushleft}
+\texttt{groupe\_A = \{"Python", "C", "SQL", "Git"\}} \\
+\texttt{groupe\_B = \{"Python", "Java", "SQL", "Linux"\}}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher les compétences communes.
+  \item Afficher les compétences propres au groupe A.
+  \item Afficher les compétences propres au groupe B.
+  \item Afficher toutes les compétences disponibles.
+  \item Vérifier si le groupe A possède toutes les compétences du groupe B.
+\end{enumerate}
+
+\textbf{Explication :} On utilise les mêmes opérations que dans l'exercice 1. Pour la dernière question, issubset() vérifie si B est inclus dans A.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=13.5cm]{images/tp4_2_ensembles_exo3_code.png} \\
+        Figure 6.19 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12cm]{images/tp4_2_ensembles_exo3_resultat.png} \\
+        Figure 6.20 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\section{Les dictionnaires}
+
+\subsection{Exercice 1 : Fiche d'un patient}
+
+\textbf{Énoncé :} Créer un dictionnaire représentant un patient avec les informations suivantes : identifiant P001, nom Ahmed, âge 25, taille 1.75 m, poids 70.5 kg et groupe sanguin O+. Exemple de départ :
+\begin{flushleft}
+\texttt{patient = \{"id": "P001", "nom": "Ahmed", "age": 25,} \\
+\texttt{"taille": 1.75, "poids": 70.5, "groupe\_sanguin": "O+"\}}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher le dictionnaire complet.
+  \item Afficher le nom du patient.
+  \item Afficher son âge.
+  \item Afficher son groupe sanguin.
+  \item Modifier son poids à 72.0.
+  \item Ajouter une clé « sexe » avec la valeur « M ».
+  \item Supprimer la clé « taille ».
+  \item Afficher toutes les clés.
+  \item Afficher toutes les valeurs.
+  \item Parcourir le dictionnaire avec une boucle \texttt{for}.
+\end{enumerate}
+
+\textbf{Explication :} On lit une valeur avec sa clé. On utilise la même écriture pour modifier une clé ou pour en ajouter une, et del pour supprimer.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11.5cm]{images/tp4_2_dictionnaires_exo1_code.png} \\
+        Figure 6.21 : Code de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=15cm]{images/tp4_2_dictionnaires_exo1_resultat.png} \\
+        Figure 6.22 : Résultat de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 2 : Gestion des équipements biomédicaux}
+
+\textbf{Énoncé :} Créer un dictionnaire contenant les équipements suivants et leur état :
+\begin{flushleft}
+\texttt{equipements = \{"ECG001": "Fonctionnel", "IRM001": "En maintenance",} \\
+\texttt{"SCN001": "Fonctionnel", "ECH001": "Hors service"\}}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher tous les équipements.
+  \item Afficher l'état de l'équipement « IRM001 ».
+  \item Ajouter un nouvel équipement « DEF001 » avec l'état « Fonctionnel ».
+  \item Modifier l'état de « ECH001 » en « En maintenance ».
+  \item Supprimer l'équipement « SCN001 ».
+  \item Afficher uniquement les équipements fonctionnels.
+  \item Compter le nombre total d'équipements.
+  \item Compter le nombre d'équipements fonctionnels.
+\end{enumerate}
+
+\textbf{Explication :} La clé est l'identifiant de l'équipement et la valeur est son état. On parcourt le dictionnaire avec une boucle pour trouver les équipements fonctionnels.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12.5cm]{images/tp4_2_dictionnaires_exo2_code.png} \\
+        Figure 6.23 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=15cm]{images/tp4_2_dictionnaires_exo2_resultat.png} \\
+        Figure 6.24 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 3 : Suivi des constantes vitales}
+
+\textbf{Énoncé :} Un système de surveillance enregistre les constantes vitales d'un patient :
+\begin{flushleft}
+\texttt{constantes = \{"temperature": 37.2, "frequence\_cardiaque": 78,} \\
+\texttt{"frequence\_respiratoire": 16, "saturation\_oxygene": 98\}}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher toutes les constantes.
+  \item Afficher la température.
+  \item Modifier la fréquence cardiaque à 82.
+  \item Ajouter une nouvelle constante : « pression\_arterielle ».
+  \item Afficher toutes les clés et leurs valeurs.
+  \item Calculer la moyenne des valeurs numériques du dictionnaire.
+  \item Créer une liste contenant uniquement les noms des constantes.
+\end{enumerate}
+Remarque : les valeurs sont utilisées ici à des fins d'exercice informatique et ne constituent pas des seuils médicaux d'interprétation.
+
+\textbf{Explication :} On additionne les valeurs avec sum() et on divise par leur nombre. Cette moyenne n'a pas de sens médical, c'est seulement un exercice.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12cm]{images/tp4_2_dictionnaires_exo3_code.png} \\
+        Figure 6.25 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=15cm]{images/tp4_2_dictionnaires_exo3_resultat.png} \\
+        Figure 6.26 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 4 : Gestion de plusieurs patients}
+
+\textbf{Énoncé :} Créer un dictionnaire contenant les informations de trois patients. Chaque patient est représenté par un dictionnaire.
+\begin{flushleft}
+\texttt{patients = \{} \\
+\texttt{"P001": \{"nom": "Ahmed", "age": 25, "temperature": 37.1\},} \\
+\texttt{"P002": \{"nom": "Sara", "age": 30, "temperature": 36.8\},} \\
+\texttt{"P003": \{"nom": "Youssef", "age": 40, "temperature": 37.5\}} \\
+\texttt{\}}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher les informations de tous les patients.
+  \item Afficher le nom du patient « P002 ».
+  \item Afficher la température du patient « P003 ».
+  \item Ajouter un quatrième patient.
+  \item Modifier l'âge du patient « P001 ».
+  \item Calculer la température moyenne des patients.
+  \item Afficher les patients dont la température enregistrée est supérieure à 37.0.
+  \item Afficher le nombre total de patients.
+\end{enumerate}
+
+\textbf{Explication :} Chaque patient est un dictionnaire dans un autre dictionnaire, donc on utilise deux clés : l'identifiant, puis l'information cherchée.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=14cm]{images/tp4_2_dictionnaires_exo4_code.png} \\
+        Figure 6.27 : Code de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=15cm]{images/tp4_2_dictionnaires_exo4_resultat.png} \\
+        Figure 6.28 : Résultat de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\section{Les chaînes de caractères}
+
+\subsection{Exercice 1 : Nettoyage des données}
+
+\textbf{Énoncé :} Un système reçoit les informations suivantes :
+\begin{flushleft}
+\texttt{identifiant = " p001-2026 "}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher la chaîne initiale.
+  \item Supprimer les espaces au début et à la fin.
+  \item Convertir la chaîne en majuscules.
+  \item Remplacer le tiret par un underscore \texttt{\_}.
+  \item Vérifier si la chaîne commence par « P001 ».
+  \item Vérifier si la chaîne contient « 2026 ».
+  \item Afficher le résultat final.
+\end{enumerate}
+
+\textbf{Explication :} On utilise strip() pour les espaces, upper() pour les majuscules et replace() pour remplacer le tiret.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=11.5cm]{images/tp4_2_chaines_exo1_code.png} \\
+        Figure 6.29 : Code de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7.5cm]{images/tp4_2_chaines_exo1_resultat.png} \\
+        Figure 6.30 : Résultat de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 2 : Analyse d'un compte rendu biomédical}
+
+\textbf{Énoncé :} On dispose du texte suivant :
+\begin{flushleft}
+\texttt{rapport = """Patient : Ahmed} \\
+\texttt{Examen : ECG} \\
+\texttt{Frequence cardiaque : 78} \\
+\texttt{Resultat : Normal"""}
+\end{flushleft}
+
+\textbf{Travail demandé :}
+\begin{enumerate}
+  \item Afficher le rapport complet.
+  \item Compter le nombre de caractères.
+  \item Compter le nombre de fois où le mot « ECG » apparaît.
+  \item Vérifier si le rapport contient le mot « Normal ».
+  \item Remplacer « Normal » par « À vérifier » dans une nouvelle chaîne.
+  \item Séparer le rapport en lignes avec \texttt{splitlines()}.
+\end{enumerate}
+
+\textbf{Explication :} On utilise len() pour les caractères, count() pour le mot ECG, replace() pour remplacer et splitlines() pour séparer les lignes.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=13cm]{images/tp4_2_chaines_exo2_code.png} \\
+        Figure 6.31 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=14cm]{images/tp4_2_chaines_exo2_resultat.png} \\
+        Figure 6.32 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\subsection{Exercice 3 : Analyse d'un texte}
+
+\textbf{Énoncé :} Écrire un programme qui demande à l'utilisateur de saisir une phrase relative au domaine biomédical. Le programme doit :
+\begin{enumerate}
+  \item Afficher la phrase en majuscules.
+  \item Afficher la phrase en minuscules.
+  \item Compter le nombre de caractères.
+  \item Compter le nombre de mots.
+  \item Compter le nombre de voyelles.
+  \item Afficher les mots séparément.
+  \item Afficher le mot le plus long.
+\end{enumerate}
+
+\textbf{Explication :} On sépare les mots avec split(). Pour les voyelles, on parcourt la phrase et on compte. Pour le mot le plus long, on utilise max() avec len.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=12cm]{images/tp4_2_chaines_exo3_code.png} \\
+        Figure 6.33 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=13cm]{images/tp4_2_chaines_exo3_resultat.png} \\
+        Figure 6.34 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+% TP5 : Exercices de synthèse
+\chapter{TP5 : Exercices de synthèse}
+
+Ce TP contient des exercices courts sur les notions des TP précédents.
+
+\section{Exercice 1 : Opérations arithmétiques}
+
+\textbf{Énoncé :} Affecter deux valeurs entières à deux variables \texttt{a} et \texttt{b}, puis calculer et afficher leur somme, leur différence, leur produit et leur quotient.
+
+\textbf{Explication :} Les valeurs de a et b sont données dans le programme. On calcule chaque opération et on l'affiche.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7.5cm]{images/tp5_exo1_code.png} \\
+        Figure 7.1 : Code de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp5_exo1_resultat.png} \\
+        Figure 7.2 : Résultat de l'exercice 1
+    \end{tabular}
+\end{center}
+
+\section{Exercice 2 : Moyenne de trois notes}
+
+\textbf{Énoncé :} Demander à l'utilisateur de saisir trois notes, puis calculer et afficher leur moyenne.
+
+\textbf{Explication :} On lit les trois notes avec float(), on fait leur somme et on divise par 3.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp5_exo2_code.png} \\
+        Figure 7.3 : Code de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp5_exo2_resultat.png} \\
+        Figure 7.4 : Résultat de l'exercice 2
+    \end{tabular}
+\end{center}
+
+\section{Exercice 3 : Conversion de température}
+
+\textbf{Énoncé :} Demander à l'utilisateur une température en degrés Celsius et afficher sa valeur en degrés Fahrenheit.
+
+\textbf{Explication :} On applique la formule F = 9 * C / 5 + 32.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=9.5cm]{images/tp5_exo3_code.png} \\
+        Figure 7.5 : Code de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp5_exo3_resultat.png} \\
+        Figure 7.6 : Résultat de l'exercice 3
+    \end{tabular}
+\end{center}
+
+\section{Exercice 4 : Reste de la division par 2}
+
+\textbf{Énoncé :} Affecter un entier à une variable \texttt{n}, puis calculer et afficher le reste de sa division par 2.
+
+\textbf{Explication :} On utilise \% pour avoir le reste. Ici le reste est 1, donc 17 est impair.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp5_exo4_code.png} \\
+        Figure 7.7 : Code de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp5_exo4_resultat.png} \\
+        Figure 7.8 : Résultat de l'exercice 4
+    \end{tabular}
+\end{center}
+
+\section{Exercice 5 : Moyenne de trois entiers}
+
+\textbf{Énoncé :} Demander à l'utilisateur de saisir trois nombres entiers, puis calculer et afficher leur moyenne.
+
+\textbf{Explication :} On fait la somme des trois nombres entre parenthèses, puis on divise par 3.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7.5cm]{images/tp5_exo5_code.png} \\
+        Figure 7.9 : Code de l'exercice 5
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=8cm]{images/tp5_exo5_resultat.png} \\
+        Figure 7.10 : Résultat de l'exercice 5
+    \end{tabular}
+\end{center}
+
+\section{Exercice 6 : Compression d'une chaîne}
+
+\textbf{Énoncé :} Lire une chaîne de caractères et la compresser en remplaçant chaque suite de caractères identiques par le caractère suivi de son nombre de répétitions. Exemple : « aaabbcdddde » donne « a3b2c1d4e1 ».
+
+\textbf{Explication :} On compte combien de fois le caractère se répète, on l'ajoute au résultat avec son nombre, puis on passe au caractère différent suivant.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp5_exo6_code.png} \\
+        Figure 7.11 : Code de l'exercice 6
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=6cm]{images/tp5_exo6_resultat.png} \\
+        Figure 7.12 : Résultat de l'exercice 6
+    \end{tabular}
+\end{center}
+
+\section{Exercice 7 : Table de multiplication}
+
+\textbf{Énoncé :} Afficher la table de multiplication de 1 à 5 sous forme de grille.
+
+\textbf{Explication :} On utilise deux boucles, une pour les lignes et une pour les colonnes. La tabulation sert à aligner les nombres.
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp5_exo7_code.png} \\
+        Figure 7.13 : Code de l'exercice 7
+    \end{tabular}
+\end{center}
+
+\begin{center}
+    \begin{tabular}{c}
+        \includegraphics[width=7cm]{images/tp5_exo7_resultat.png} \\
+        Figure 7.14 : Résultat de l'exercice 7
+    \end{tabular}
+\end{center}
+
+% Conclusion
+\chapter{Conclusion générale}
+
+Dans ce rapport, j'ai présenté les cinq TP du module M115.
+
+Le TP1 m'a permis d'utiliser les variables et les entrées/sorties. Dans le TP2, j'ai travaillé avec les conditions, et dans le TP3 avec les boucles. Le TP4 contient les boucles imbriquées et les structures de données. Le TP5 est une révision de ces notions.
+
+Il faut faire attention à certains points : les indices commencent à 0, la dernière valeur de \texttt{range()} n'est pas prise, et un tuple ne peut pas être modifié. Il est aussi utile de tester chaque programme avec plusieurs valeurs.
+
+Ces TP sont une base pour la suite, par exemple les fonctions et les fichiers.
+
+\end{document}
