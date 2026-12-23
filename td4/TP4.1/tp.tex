@@ -1,0 +1,445 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\begin{document}
+\subsection{EXERCICE 1 : GESTION DES TEMPÉRATURES}
+Un dispositif biomédical enregistre la température corporelle d'un patient pendant six heures. Les températures enregistrées sont :
+\begin{center}
+    \texttt{temperatures = [36.8, 37.1, 37.5, 38.2, 37.9, 37.4]}
+\end{center}
+\noindent
+$\triangleright$ \textbf{Travail demandé :}
+\begin{enumerate}
+    \item Afficher la liste des températures.
+    \item Afficher la première et la dernière température.
+    \item Afficher la température enregistrée à la troisième heure.
+    \item Ajouter une nouvelle température : $37.2$.
+    \item Modifier la deuxième température par $37.0$.
+    \item Supprimer la température $38.2$.
+    \item Afficher le nombre de températures enregistrées.
+    \item Calculer la température moyenne.
+    \item Afficher la température maximale et minimale.
+    \item Afficher les températures supérieures à $37.5\,^\circ$C.
+\end{enumerate}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{../images/image1.png}
+\caption{pratique exercice 1}
+\end{figure}
+\subsection{EXERCICE 2 : GESTION DES MESURES CARDIAQUES}
+Un appareil de surveillance enregistre les fréquences cardiaques suivantes (en battements par minute) :
+\begin{center}
+    \texttt{frequences = [72, 75, 80, 78, 85, 90, 76, 82]}
+\end{center}
+\noindent
+$\triangleright$ \textbf{Travail demandé :}
+\begin{enumerate}
+    \item Afficher toutes les fréquences.
+    \item Ajouter une nouvelle mesure.
+    \item Trier les fréquences par ordre croissant.
+    \item Trier les fréquences par ordre décroissant.
+    \item Compter le nombre de mesures égales à $80$.
+    \item Rechercher si la fréquence $90$ existe dans la liste.
+    \item Créer une nouvelle liste contenant uniquement les fréquences supérieures à $80$.
+    \item Calculer la moyenne des fréquences.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image2.png}
+    \caption{Pratique exercice 2}
+\end{figure}
+\subsection{EXERCICE 3 : GESTION DES ÉQUIPEMENTS BIOMÉDICAUX}
+Un laboratoire possède les équipements suivants :
+\begin{center}
+    \texttt{equip = ["ECG", "IRM", "Scanner", "Échographe", "Moniteur multiparamétrique"]}
+\end{center}
+\noindent
+$\triangleright$ \textbf{Travail demandé :}
+\begin{enumerate}
+    \item Afficher tous les équipements.
+    \item Ajouter un équipement : \og Défibrillateur \fg{}.
+    \item Supprimer \og Scanner \fg{}.
+    \item Vérifier si \og ECG \fg{} existe dans la liste.
+    \item Afficher les équipements dont le nom contient plus de $8$ caractères.
+    \item Afficher le nombre total d'équipements.
+    \item Copier la liste dans une nouvelle variable.
+    \item Afficher les deux listes.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image3.png}
+    \caption{Pratique exercice 3}
+\end{figure}
+\subsection{EXERCICE 4 : ANALYSE DE PLUSIEURS MESURES}
+On dispose de deux listes contenant les mesures de deux patients :
+
+\begin{center}
+    \texttt{patient\_A = [36.8, 37.2, 37.0, 36.9]}\\
+    \texttt{patient\_B = [37.1, 38.0, 37.5, 37.3]}
+\end{center}
+\noindent
+Travail demandé :
+\begin{enumerate}
+    \item Fusionner les deux listes.
+    \item Calculer la moyenne des mesures des deux patients.
+    \item Trouver la valeur maximale.
+    \item Trouver la valeur minimale.
+    \item Afficher les mesures supérieures à $37.5$.
+    \item Créer une nouvelle liste contenant les mesures des deux patients triés par ordre croissant.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image4.png}
+    \caption{Pratique exercice 4}
+\end{figure}
+\subsection{EXERCICE 5 : INFORMATIONS D'UN PATIENT}
+Un système biomédical stocke les informations de base d'un patient dans un tuple :
+
+\begin{center}
+    \texttt{patient = ("P001", "Ahmed", 25, 1.75, 70.5)}
+\end{center}
+
+\noindent
+Les informations représentent respectivement : identifiant, nom, âge, taille et poids.
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Afficher le tuple complet.
+    \item Afficher l'identifiant du patient.
+    \item Afficher le nom du patient.
+    \item Afficher son âge.
+    \item Afficher sa taille et son poids.
+    \item Afficher le nombre d'éléments du tuple.
+    \item Vérifier si le nom \og Ahmed \fg{} existe dans le tuple.
+    \item Essayer de modifier l'âge du patient. Que constatez-vous ?
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image5.png}
+    \caption{Pratique exercice 5}
+\end{figure}
+\subsection{EXERCICE 6 : DÉCOMPOSITION DES DONNÉES}
+Un appareil ECG retourne les informations suivantes :
+
+\begin{center}
+    \texttt{resultat = ("ECG001", "Patient A", 78, "Normal")}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Décomposer le tuple dans quatre variables.
+    \item Afficher chaque variable séparément.
+    \item Échanger les valeurs de deux variables en utilisant une affectation multiple.
+    \item Créer un nouveau tuple contenant l'identifiant, la fréquence et le résultat.
+    \item Concaténer ce nouveau tuple avec un autre tuple contenant la date de mesure.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image6.png}
+    \caption{Pratique exercice 6}
+\end{figure}
+\subsection{EXERCICE 8 : COMPARAISON DES MESURES}
+Deux appareils mesurent la fréquence cardiaque d'un patient :
+
+\begin{center}
+    \texttt{appareil\_1 = (72, 75, 78, 80)}\\
+    \texttt{appareil\_2 = (74, 76, 79, 82)}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Comparer les deux tuples.
+    \item Créer un troisième tuple contenant toutes les mesures.
+    \item Afficher les mesures de l'appareil 1 et de l'appareil 2 séparément.
+    \item Calculer la moyenne des mesures de chaque appareil.
+    \item Déterminer quel appareil possède la moyenne la plus élevée.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image8.png}
+    \caption{Pratique exercice 8}
+\end{figure}
+\subsection{EXERCICE 9 : PATIENTS SUIVIS PAR DEUX SERVICES}
+Deux services hospitaliers suivent des patients :
+
+\begin{center}
+    \texttt{service\_A = \{"P001", "P002", "P003", "P004", "P005"\}}\\
+    \texttt{service\_B = \{"P003", "P004", "P006", "P007"\}}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Afficher les patients du service A.
+    \item Afficher les patients du service B.
+    \item Identifier les patients suivis par les deux services.
+    \item Identifier les patients suivis uniquement par le service A.
+    \item Identifier les patients suivis uniquement par le service B.
+    \item Identifier tous les patients suivis par au moins un des deux services.
+    \item Calculer le nombre total de patients distincts.
+\end{enumerate}
+
+\noindent
+Indication : utiliser les opérations \texttt{intersection()}, \texttt{difference()} et \texttt{union()}.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image9.png}
+    \caption{Pratique exercice 9}
+\end{figure}
+\subsection{EXERCICE 10 : DÉTECTION DES IDENTIFIANTS EN DOUBLE}
+Un système enregistre les identifiants des équipements utilisés dans un laboratoire :
+
+\begin{center}
+    \texttt{ID = ["EQ001", "EQ002", "EQ003", "EQ002", "EQ004", "EQ001", "EQ005", "EQ003"]}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Convertir la liste en ensemble.
+    \item Afficher les identifiants uniques.
+    \item Déterminer le nombre d'identifiants uniques.
+    \item Comparer le nombre d'éléments de la liste avec celui de l'ensemble.
+    \item Identifier les identifiants apparaissant plusieurs fois.
+\end{enumerate}
+
+\noindent
+Indication : vous pouvez utiliser une boucle et la méthode \texttt{count()} de la liste.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image10.png}
+    \caption{Pratique exercice 10}
+\end{figure}
+\subsection{EXERCICE 11 : COMPARAISON DES COMPÉTENCES TECHNIQUES}
+Deux groupes d'étudiants maîtrisent certaines technologies :
+
+\begin{center}
+    \texttt{groupe\_A = \{"Python", "C", "SQL", "Git"\}}\\
+    \texttt{groupe\_B = \{"Python", "Java", "SQL", "Linux"\}}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Afficher les compétences communes.
+    \item Afficher les compétences propres au groupe A.
+    \item Afficher les compétences propres au groupe B.
+    \item Afficher toutes les compétences disponibles.
+    \item Vérifier si le groupe A possède toutes les compétences du groupe B.
+\end{enumerate}
+\begin{figure}[H]%
+    \centering%
+   % \includegraphics[width=0.8\textwidth]{../images/image11.png}
+    %\caption{Pratique exercice 11}
+\end{figure}%
+\subsection{EXERCICE 12 : FICHE D'UN PATIENT}
+Créer un dictionnaire représentant un patient avec les informations suivantes :
+
+\begin{itemize}
+    \item Identifiant : P001
+    \item Nom : Ahmed
+    \item Âge : $25$
+    \item Taille : $1.75$ m
+    \item Poids : $70.5$ kg
+    \item Groupe sanguin : O+
+\end{itemize}
+
+\noindent
+Exemple de départ :
+
+\begin{center}
+    \small
+    \texttt{patient = \{"id": "P001", "nom": "Ahmed", "age": 25, "taille": 1.75,}\\
+    \texttt{"poids": 70.5, "groupe\_sanguin": "O+"\}}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Afficher le dictionnaire complet.
+    \item Afficher le nom du patient.
+    \item Afficher son âge.
+    \item Afficher son groupe sanguin.
+    \item Modifier son poids à $72.0$.
+    \item Ajouter une clé \og sexe \fg{} avec la valeur \og M \fg{}.
+    \item Supprimer la clé \og taille \fg{}.
+    \item Afficher toutes les clés.
+    \item Afficher toutes les valeurs.
+    \item Parcourir le dictionnaire avec une boucle \texttt{for}.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image12.png}
+    \caption{Pratique exercice 12}
+\end{figure}
+\subsection{EXERCICE 13 : GESTION DES ÉQUIPEMENTS BIOMÉDICAUX}
+Créer un dictionnaire contenant les équipements suivants et leur état :
+
+\begin{center}
+    \small
+    \texttt{equipements = \{"ECG001": "Fonctionnel", "IRM001": "En maintenance",}\\
+    \texttt{"SCN001": "Fonctionnel", "ECH001": "Hors service"\}}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Afficher tous les équipements.
+    \item Afficher l'état de l'équipement \og IRM001 \fg{}.
+    \item Ajouter un nouvel équipement \og DEF001 \fg{} avec l'état \og Fonctionnel \fg{}.
+    \item Modifier l'état de \og ECH001 \fg{} en \og En maintenance \fg{}.
+    \item Supprimer l'équipement \og SCN001 \fg{}.
+    \item Afficher uniquement les équipements fonctionnels.
+    \item Compter le nombre total d'équipements.
+    \item Compter le nombre d'équipements fonctionnels.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image13.png}
+    \caption{Pratique exercice 13}
+\end{figure}
+\subsection{EXERCICE 14 : SUIVI DES CONSTANTES VITALES}
+Un système de surveillance enregistre les constantes vitales d'un patient :
+
+\begin{center}
+    \small
+    \texttt{constantes = \{"temperature": 37.2, "frequence\_cardiaque": 78,}\\
+    \texttt{"frequence\_respiratoire": 16, "saturation\_oxygene": 98\}}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Afficher toutes les constantes.
+    \item Afficher la température.
+    \item Modifier la fréquence cardiaque à $82$.
+    \item Ajouter une nouvelle constante : \og pression\_arterielle \fg{}.
+    \item Afficher toutes les clés et leurs valeurs.
+    \item Calculer la moyenne des valeurs numériques du dictionnaire.
+    \item Créer une liste contenant uniquement les noms des constantes.
+\end{enumerate}
+
+\noindent
+Remarque : les valeurs sont utilisées ici à des fins d'exercice informatique et ne constituent pas des seuils médicaux d'interprétation.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image14.png}
+    \caption{Pratique exercice 14}
+\end{figure}
+\subsection{EXERCICE 15 : GESTION DE PLUSIEURS PATIENTS}
+Créer un dictionnaire contenant les informations de trois patients. Chaque patient est représenté par un dictionnaire.
+
+\begin{center}
+    \small
+    \texttt{patients = \{}\\
+    \texttt{"P001": \{"nom": "Ahmed", "age": 25, "temperature": 37.1\},}\\
+    \texttt{"P002": \{"nom": "Sara", "age": 30, "temperature": 36.8\},}\\
+    \texttt{"P003": \{"nom": "Youssef", "age": 40, "temperature": 37.5\}}\\
+    \texttt{\}}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Afficher les informations de tous les patients.
+    \item Afficher le nom du patient \og P002 \fg{}.
+    \item Afficher la température du patient \og P003 \fg{}.
+    \item Ajouter un quatrième patient.
+    \item Modifier l'âge du patient \og P001 \fg{}.
+    \item Calculer la température moyenne des patients.
+    \item Afficher les patients dont la température enregistrée est supérieure à $37.0$.
+    \item Afficher le nombre total de patients.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image15.png}
+    \caption{Pratique exercice 15}
+\end{figure}
+\subsection{EXERCICE 16 : NETTOYAGE DES DONNÉES}
+Un système reçoit les informations suivantes :
+
+\begin{center}
+    \texttt{identifiant = " p001-2026 "}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Afficher la chaîne initiale.
+    \item Supprimer les espaces au début et à la fin.
+    \item Convertir la chaîne en majuscules.
+    \item Remplacer le tiret par un underscore \texttt{\_}.
+    \item Vérifier si la chaîne commence par \og P001 \fg{}.
+    \item Vérifier si la chaîne contient \og 2026 \fg{}.
+    \item Afficher le résultat final.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image16.png}
+    \caption{Pratique exercice 16}
+\end{figure}
+\subsection{EXERCICE 17 : ANALYSE D'UN COMPTE RENDU BIOMÉDICAL}
+On dispose du texte suivant :
+
+\begin{center}
+    \texttt{rapport = """Patient : Ahmed}\\
+    \texttt{Examen : ECG}\\
+    \texttt{Frequence cardiaque : 78}\\
+    \texttt{Resultat : Normal"""}
+\end{center}
+
+\noindent
+Travail demandé :
+
+\begin{enumerate}
+    \item Afficher le rapport complet.
+    \item Compter le nombre de caractères.
+    \item Compter le nombre de fois où le mot \og ECG \fg{} apparaît.
+    \item Vérifier si le rapport contient le mot \og Normal \fg{}.
+    \item Remplacer \og Normal \fg{} par \og À vérifier \fg{} dans une nouvelle chaîne.
+    \item Séparer le rapport en lignes avec \texttt{splitlines()}.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image17.png}
+    \caption{Pratique exercice 17}
+\end{figure}
+\subsection{EXERCICE 18 : ANALYSE D'UN TEXTE}
+Écrire un programme qui demande à l'utilisateur de saisir une phrase relative au domaine biomédical.
+
+\noindent
+Le programme doit :
+
+\begin{enumerate}
+    \item Afficher la phrase en majuscules.
+    \item Afficher la phrase en minuscules.
+    \item Compter le nombre de caractères.
+    \item Compter le nombre de mots.
+    \item Compter le nombre de voyelles.
+    \item Afficher les mots séparément.
+    \item Afficher le mot le plus long.
+\end{enumerate}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{../images/image18.png}
+    \caption{Pratique exercice 18}
+\end{figure}
+\end{document}
